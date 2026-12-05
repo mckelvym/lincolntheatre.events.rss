@@ -5,7 +5,7 @@
     <link>https://lincolntheatre.com/events/</link>
     <description>Upcoming events at Lincoln Theatre in Raleigh, NC</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 4 Dec 2026 22:15:45 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 5 Dec 2026 00:15:42 GMT</lastBuildDate>
     <item>
       <title>Josh Ross (2027-04-16)</title>
       <link>https://lincolntheatre.com/event/josh-ross/lincoln-theatre/raleigh-north-carolina/</link>
@@ -461,14 +461,6 @@
       <ev:startdate>2026-11-28</ev:startdate>
       <pubDate>Mon, 05 Oct 2026 10:16:54 +0000</pubDate>
       <enclosure type="image/jpeg" url="https://lincolntheatre.com/wp-content/uploads/2026/08/crucial-fiya.jpeg"/>
-    </item>
-    <item>
-      <title>Friendsgiving Featuring Duck &amp; friends (2026-11-27)</title>
-      <link>https://lincolntheatre.com/event/friendsgiving-featuring-duck-friends/lincoln-theatre/raleigh-north-carolina/</link>
-      <guid isPermaLink="true">https://lincolntheatre.com/event/friendsgiving-featuring-duck-friends/lincoln-theatre/raleigh-north-carolina/</guid>
-      <ev:startdate>2026-11-27</ev:startdate>
-      <pubDate>Mon, 05 Oct 2026 10:16:54 +0000</pubDate>
-      <enclosure type="image/jpeg" url="https://lincolntheatre.com/wp-content/uploads/2026/09/friendsgiving-featuring-duck-friends.jpeg"/>
     </item>
   </channel>
 </rss>
