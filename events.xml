@@ -5,7 +5,7 @@
     <link>https://lincolntheatre.com/events/</link>
     <description>Upcoming events at Lincoln Theatre in Raleigh, NC</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:16:01 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:15:43 GMT</lastBuildDate>
     <item>
       <title>Shakedown Citi (Grateful Dead Tribute) (2027-01-31)</title>
       <link>https://lincolntheatre.com/event/shakedown-citi-grateful-dead-tribute/lincoln-theatre/raleigh-north-carolina/</link>
@@ -527,14 +527,6 @@
       <ev:startdate>2026-12-05</ev:startdate>
       <pubDate>Mon, 05 Oct 2026 10:16:54 +0000</pubDate>
       <enclosure type="image/jpeg" url="https://lincolntheatre.com/wp-content/uploads/2026/09/jessica-audiffred-w-mavic.jpeg"/>
-    </item>
-    <item>
-      <title>Start Making Sense (2026-12-04)</title>
-      <link>https://lincolntheatre.com/event/start-making-sense-2/lincoln-theatre/raleigh-north-carolina/</link>
-      <guid isPermaLink="true">https://lincolntheatre.com/event/start-making-sense-2/lincoln-theatre/raleigh-north-carolina/</guid>
-      <ev:startdate>2026-12-04</ev:startdate>
-      <pubDate>Mon, 05 Oct 2026 10:16:54 +0000</pubDate>
-      <enclosure type="image/jpeg" url="https://lincolntheatre.com/wp-content/uploads/2026/08/start-making-sense.jpeg"/>
     </item>
   </channel>
 </rss>
